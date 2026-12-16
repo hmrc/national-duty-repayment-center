@@ -3,7 +3,7 @@ import scoverage.ScoverageKeys
 import uk.gov.hmrc.SbtAutoBuildPlugin
 import uk.gov.hmrc.DefaultBuildSettings
 
-val bootstrapVersion = "10.7.0"
+val bootstrapVersion = "10.10.0"
 val playVersion      = 30
 
 lazy val compileDeps = Seq(
@@ -14,9 +14,9 @@ lazy val compileDeps = Seq(
 def testDeps: Seq[ModuleID] =
   Seq(
     "uk.gov.hmrc"            %% s"bootstrap-test-play-$playVersion" % bootstrapVersion,
-    "org.scalatest"          %% "scalatest"                         % "3.2.19",
-    "org.scalatestplus"      %% "mockito-4-11"                      % "3.2.17.0",
-    "com.vladsch.flexmark"    % "flexmark-all"                      % "0.64.6",
+    "org.scalatest"          %% "scalatest"                         % "3.2.20",
+    "org.scalatestplus"      %% "mockito-4-11"                      % "3.2.18.0",
+    "com.vladsch.flexmark"    % "flexmark-all"                      % "0.64.8",
     "org.scalatestplus.play" %% "scalatestplus-play"                % "7.0.2"
   ).map(_ % Test)
 
